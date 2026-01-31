@@ -1,0 +1,269 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+header{
+    width: 100%;
+    height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.1),rgba(0,0,0,0.2)),
+     url(backgroundimg.jpeg);
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+nav{
+    width: 100%;
+    height:100px;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(1, 15, 15);
+    align-items: center;
+    padding: 10px 2px;
+}
+.logo h1{
+    font-size: 28px;
+    font-weight: bold;
+    display: flex;
+    color: white;
+}
+.menu a{
+    display: flex;
+    text-decoration: none;
+    float : right;
+    font-size: 16px;
+    text-transform: uppercase;
+    padding: 0px 30px;
+    color: white;
+    position: relative;
+}
+.menu a:before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    border-bottom: 2px solid white;
+    transition: 0.4s;
+}
+.menu a:hover:before{
+    width: 90%;
+}
+.register a{
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: azure;
+    border-radius: 8px;
+    transition: 0.6s;
+    box-shadow: rgb(0,0,0,0.1);
+
+
+}
+.txt{
+    max-width: 650px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    color: black;
+    
+}
+   
+
+.txt h1{
+    font-size: 2.0em;
+}
+.txt a{
+    text-decoration: none;
+    background-color: rgb(2, 14, 19);
+    color: white;
+    padding: 10px 20px;
+    letter-spacing: 3px;
+    transition: 0.6s;
+    border-radius: 5px;
+
+}
+
+
+.about-page{
+    padding: 120px 10% 80px;
+    background: #f6fff8;
+    min-height: 100vh;
+}
+.about-container{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+.about-image img{
+    width: 100%;
+    max-width: 1200px;
+    border-radius: 8px;
+    box-shadow: rgba(44, 3, 3, 0.1);
+
+}
+.about-content{
+    background: rgb(170, 166, 166);
+    padding: 30px;
+    border-radius: 12px;
+}
+.about-content h1{
+    margin-bottom: 18px;
+}
+.about-content p{
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+.about-content ul{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.about-content ul li{
+    margin-bottom: 8px;
+}
+.about-btn{
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    background-color: rgb(4, 33, 44);
+    color: white;
+    border-radius: 20px;
+
+}
+.footer{
+    background-color: rgb(2, 15, 20);
+    color: white;
+    padding: 25px 0px;
+    text-align: center;
+
+}
+
+.contact-page{
+    padding: 120px 10% 80px;
+    background-color: #f6fff8;
+    min-height: 80vh;
+    text-align: center;
+}
+.contact-page h1{
+    margin-bottom: 10px;
+}
+.contact-intro{
+    margin-bottom: 40px;
+}
+.contact-container{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+
+}
+.contact-info{
+    padding: 95px 66px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0, 0.1);
+    letter-spacing: 1.6;
+}
+.contact-info h3{
+    margin-bottom: 28px;
+    font-size: 25px;
+}
+.contact-info p{
+    line-height: 26px;
+    text-align: justify;
+}
+.contact-form{
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 1px 20px rgba(0,0,0,0.1);
+    max-width: 550px;
+    width: 100%;
+}
+.contact-form input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border:1px solid black
+
+}
+.contact-form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border:1px solid black
+
+}
+.contact-form button{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(3, 23, 31);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+body{
+    background-color: #f0f0f0;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+
+}
+.card{
+    width: 325px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0,0,0,0.2);
+    margin: 20px;
+    margin-bottom: 55px;
+}
+.card img{
+    width: 100%;
+    height: 315px;
+}
+.card-content{
+    padding: 16px;
+}
+.card-content h3{
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+.card-content p{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.3;
+}
+.card-content .btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 15px;
+
+}
+.threat-page{
+    padding: 60px 60px;
+    background-color: #ffffff;
+    min-height: 100vh;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.threat-page h1{
+    margin-bottom: 10px;
+}
+.threat-intro{
+    margin-bottom: 10px;
+}
